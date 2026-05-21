@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Typst/cache/build scratch
+.typst-cache/
+.cache/
+*.tmp
+
+# Local secrets/config never belong in the thesis repo
+.env
+.env.*
+*.key
+*.pem
+*.p12

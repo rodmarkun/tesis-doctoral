@@ -1,0 +1,24 @@
+[conf]
+default-lang = "es"
+
+[lang.es]
+table_of_contents = "Índice general"
+list_of_tables = "Índice de tablas"
+list_of_figures = "Índice de figuras"
+chapter = "Capítulo"
+section = "Sección"
+subsection = "Subsección"
+subsubsection = "Subsubsección"
+contents = "Contenidos"
+appendix = "Anexo"
+
+[lang.en]
+table_of_contents = "Contents"
+list_of_tables = "List of Tables"
+list_of_figures = "List of Figures"
+chapter = "Chapter"
+section = "Section"
+subsection = "Subsection"
+subsubsection = "Subsubsection"
+contents = "Contents"
+appendix = "Appendix"
